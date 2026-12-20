@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+.gigaide/
+# Gradle / build
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+# OS
+.DS_Store
+Thumbs.db
